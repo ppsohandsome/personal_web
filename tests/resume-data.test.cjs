@@ -39,6 +39,8 @@ assert.equal(zh.projects['parcel-sorting'].title, '中国邮政快递站智能�
 assert.equal(zh.projects['quzhou-guide'].title, '杭州衢州古城智能讲解器');
 assert.equal(zh.projects['railway-monitoring'].title, '中铁华铁维保系统');
 assert.equal(zh.projects['drone-inspection'].title, '国家能源集团铁路巡检系统');
+assert(zh.projects['normacore-agent'].summary.includes('VLA'));
+assert(zh.projects['parcel-sorting'].bullets.slice(0, 2).join().includes('VLA'));
 assert(presentation.includes('GVwGbDMH5KE'));
 assert(en.projects.find((entry) => entry.id === 'zilo-ring').bullets.join().includes('binary 0/1'));
 assert(zh.projects['zilo-ring'].bullets.join().includes('快速双次动作'));

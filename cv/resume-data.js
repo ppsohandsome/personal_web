@@ -53,10 +53,10 @@ window.RESUME_DATA = {
     {
       id: "normacore-agent", enabled: false, bulletLimit: 3,
       title: "NormaCore Agentic Robot Control System", organization: "NormaCore CIC Hackathon Team Project", period: "11.2026",
-      summary: "Built an AI-native control system that enables Claude to understand a task and operate a physical robot arm through reusable MCP skills.",
-      stack: "Claude, MCP, Python, NormaCore Station, AprilTag, robot vision, inverse kinematics",
+      summary: "Built a VLA-oriented agentic control system that enables Claude to understand a task and operate a physical robot arm through reusable MCP skills.",
+      stack: "VLA, Claude, MCP, Python, NormaCore Station, AprilTag, robot vision, inverse kinematics",
       result: "Delivered a working demo in which Claude completed closed-loop pickup tasks from visual observation to physical execution and verification.",
-      bullets: ["Built an AI-to-robot control layer that converts natural-language instructions into closed-loop observe, plan, pick and place workflows", "Designed reusable MCP skills with visual result verification, automatic retry and guarded execution, integrating overhead and wrist cameras with NormaCore Station and inverse kinematics", "Implemented AprilTag workspace localization, nine-point placement calibration and controlled multi-view image acquisition for reliable physical operation"]
+      bullets: ["Built a VLA/agent-compatible action layer that converts natural-language instructions into closed-loop observe, plan, pick and place workflows", "Designed reusable MCP robot skills with visual result verification, automatic retry and guarded execution, giving VLA agents a reliable interface to overhead and wrist cameras, NormaCore Station and inverse kinematics", "Implemented AprilTag workspace localization, nine-point placement calibration and controlled multi-view image acquisition for reliable physical operation"]
     },
     {
       id: "anythingmcp-sandbox", enabled: false, bulletLimit: 3,
@@ -66,10 +66,10 @@ window.RESUME_DATA = {
     {
       id: "parcel-sorting", enabled: true, bulletLimit: 2,
       title: "China Post Intelligent Parcel Sorting System", organization: "Team Project", period: "03.2026 - Present",
-      summary: "Developed a vision-guided robotic sorting cell for China Post, automating parcel recognition, 3D grasp planning, pickup and placement.",
-      stack: "Python, Tkinter, YOLO, Open3D, PCA, TCP/IP, robot I/O control",
+      summary: "Developed a vision-guided robotic sorting cell for China Post, combining deterministic 3D grasping with VLA-ready perception and action interfaces.",
+      stack: "VLA-ready action interface, Python, YOLO, Open3D, RGB-D, TCP/IP, robot I/O control",
       result: "Trialled at a Jinan postal parcel distribution site for one month.",
-      bullets: ["Built the perception-to-action pipeline for a Nova5 robot, Orbbec depth camera and Schmalz vacuum gripper, turning parcel images into executable sorting actions", "Combined YOLO and RGB-D point clouds to estimate grasp points and surface orientation, then applied hand-eye transformation and tool-centre-point compensation", "Integrated robot motion, vacuum I/O and a pick-and-place state machine into one operator workflow", "Added next-target preselection, duplicate filtering, failure recovery and live monitoring; trialled the system at a Jinan postal distribution site for one month"]
+      bullets: ["Built a modular perception-to-action pipeline for a Nova5 robot, Orbbec depth camera and Schmalz vacuum gripper, exposing recognition, grasping and placement as VLA/agent-ready actions", "Combined YOLO and RGB-D point clouds for reliable low-level grasp execution, providing a deterministic robotics layer beneath future VLA task planning", "Integrated robot motion, vacuum I/O and a pick-and-place state machine into one operator workflow", "Added next-target preselection, duplicate filtering, failure recovery and live monitoring; trialled the system at a Jinan postal distribution site for one month"]
     },
     {
       id: "quzhou-guide", enabled: false, bulletLimit: 3,
@@ -207,10 +207,10 @@ window.RESUME_ZH = {
   projects: {
     "normacore-agent": {
       title: "NormaCore 智能机械臂 Agent 控制系统", organization: "NormaCore CIC Hackathon 团队项目", period: "2026.11",
-      summary: "构建 AI 原生机械臂控制系统，使 Claude 能够理解任务并通过可复用 MCP 技能直接操作实体机械臂。",
-      stack: "Claude、MCP、Python、NormaCore Station、AprilTag、机器人视觉、逆运动学",
+      summary: "构建面向 VLA 的智能机械臂控制系统，使 Claude 能够理解任务并通过可复用 MCP 技能直接操作实体机械臂。",
+      stack: "VLA、Claude、MCP、Python、NormaCore Station、AprilTag、机器人视觉、逆运动学",
       result: "完成可运行实机演示，由 Claude 自主完成从视觉观察、任务规划到实体抓取和结果复核的闭环流程。",
-      bullets: ["构建 AI 到实体机械臂的控制层，将自然语言指令转化为观察、规划、抓取和放置的闭环任务", "设计带视觉结果验证、自动重试与安全约束的 MCP 技能，打通顶部及腕部相机、NormaCore Station 与逆运动学控制", "实现 AprilTag 工作区定位、九点放置标定与受控多视角采集，提高实体操作的可复用性与可靠性"]
+      bullets: ["构建 VLA/Agent 可调用的实体机械臂动作层，将自然语言指令转化为观察、规划、抓取和放置的闭环任务", "设计带视觉结果验证、自动重试与安全约束的 MCP 技能，为 VLA 智能体统一接入顶部及腕部相机、NormaCore Station 与逆运动学控制", "实现 AprilTag 工作区定位、九点放置标定与受控多视角采集，提高实体操作的可复用性与可靠性"]
     },
     "anythingmcp-sandbox": {
       title: "AnythingMCP Code Mode 沙箱", organization: "Black Forest Hackathon 团队项目", period: "2026.10",
@@ -218,10 +218,10 @@ window.RESUME_ZH = {
     },
     "parcel-sorting": {
       title: "中国邮政快递站智能分拣系统", organization: "团队协作项目", period: "2026.03 - 至今",
-      summary: "面向中国邮政快递站开发视觉引导机器人分拣单元，实现包裹识别、三维抓取规划、吸取与分类放置。",
-      stack: "Python、Tkinter、YOLO、Open3D、PCA、TCP/IP、机械臂 I/O 控制",
+      summary: "面向中国邮政快递站开发视觉引导机器人分拣单元，将确定性三维抓取与面向 VLA 的感知、动作接口结合。",
+      stack: "VLA 兼容动作接口、Python、YOLO、Open3D、RGB-D、TCP/IP、机械臂 I/O 控制",
       result: "已在济南市邮政快递集散点试运行一个月。",
-      bullets: ["搭建 Nova5 机械臂、Orbbec 深度相机与 Schmalz 真空吸盘的感知到执行链路，将包裹图像转化为可执行分拣动作", "融合 YOLO 与 RGB-D 点云估计抓取点和表面方向，完成手眼坐标转换、末端姿态计算与工具中心点补偿", "集成机械臂运动、真空 I/O 与抓取放置状态机，形成统一操作流程", "实现下一目标预选、重复目标过滤、失败恢复与实时监控；系统已在济南邮政快递集散点试运行一个月"]
+      bullets: ["搭建 Nova5 机械臂、Orbbec 深度相机与 Schmalz 真空吸盘的模块化感知执行链路，将识别、抓取和放置封装为 VLA/Agent 可调度动作", "融合 YOLO 与 RGB-D 点云实现稳定的底层抓取执行，为后续 VLA 高层任务规划提供确定性机器人能力", "集成机械臂运动、真空 I/O 与抓取放置状态机，形成统一操作流程", "实现下一目标预选、重复目标过滤、失败恢复与实时监控；系统已在济南邮政快递集散点试运行一个月"]
     },
     "quzhou-guide": {
       title: "杭州衢州古城智能讲解器", organization: "山东有向图智能科技有限公司", period: "2025.09 - 2026.02",
