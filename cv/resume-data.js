@@ -52,11 +52,11 @@ window.RESUME_DATA = {
   projects: [
     {
       id: "normacore-agent", enabled: false, bulletLimit: 3,
-      title: "Claude + MCP Robot Arm Agent", organization: "NormaCore CIC Hackathon Team Project", period: "11.2026",
-      summary: "Built an agentic robot-control system that lets Claude operate a physical arm through structured MCP skills.",
+      title: "NormaCore Agentic Robot Control System", organization: "NormaCore CIC Hackathon Team Project", period: "11.2026",
+      summary: "Built an AI-native control system that enables Claude to understand a task and operate a physical robot arm through reusable MCP skills.",
       stack: "Claude, MCP, Python, NormaCore Station, AprilTag, robot vision, inverse kinematics",
-      result: "Demonstrated a closed-loop pickup workflow from visual observation to physical execution and verification.",
-      bullets: ["Exposed visual observation, pickup, sorting, placement and arm-control capabilities as structured MCP tools for Claude", "Connected overhead and wrist-camera perception to NormaCore Station, inverse kinematics and guarded physical execution", "Implemented AprilTag desktop localization, nine-point placement calibration and multi-view wrist-camera acquisition"]
+      result: "Delivered a working demo in which Claude completed closed-loop pickup tasks from visual observation to physical execution and verification.",
+      bullets: ["Built an AI-to-robot control layer that converts natural-language instructions into closed-loop observe, plan, pick and place workflows", "Designed reusable MCP skills with visual result verification, automatic retry and guarded execution, integrating overhead and wrist cameras with NormaCore Station and inverse kinematics", "Implemented AprilTag workspace localization, nine-point placement calibration and controlled multi-view image acquisition for reliable physical operation"]
     },
     {
       id: "anythingmcp-sandbox", enabled: false, bulletLimit: 3,
@@ -65,35 +65,35 @@ window.RESUME_DATA = {
     },
     {
       id: "parcel-sorting", enabled: true, bulletLimit: 2,
-      title: "Intelligent Parcel Sorting System", organization: "Team Project", period: "03.2026 - Present",
-      summary: "Combined a Dobot Nova5 collaborative robot, Orbbec depth camera and Schmalz vacuum gripper for parcel recognition, grasping and placement.",
+      title: "China Post Intelligent Parcel Sorting System", organization: "Team Project", period: "03.2026 - Present",
+      summary: "Developed a vision-guided robotic sorting cell for China Post, automating parcel recognition, 3D grasp planning, pickup and placement.",
       stack: "Python, Tkinter, YOLO, Open3D, PCA, TCP/IP, robot I/O control",
       result: "Trialled at a Jinan postal parcel distribution site for one month.",
-      bullets: ["Collaborated on parcel recognition, grasping and placement with a Dobot Nova5, Orbbec depth camera and Schmalz vacuum gripper", "Combined YOLO and point clouds for grasp points, surface normals, hand-eye transforms and TCP compensation", "Integrated robot motion, vacuum I/O and a pick-and-place state machine", "Added next-target preselection, deduplication, failure recovery and monitoring; trialled at a Jinan postal parcel distribution site for one month"]
+      bullets: ["Built the perception-to-action pipeline for a Nova5 robot, Orbbec depth camera and Schmalz vacuum gripper, turning parcel images into executable sorting actions", "Combined YOLO and RGB-D point clouds to estimate grasp points and surface orientation, then applied hand-eye transformation and tool-centre-point compensation", "Integrated robot motion, vacuum I/O and a pick-and-place state machine into one operator workflow", "Added next-target preselection, duplicate filtering, failure recovery and live monitoring; trialled the system at a Jinan postal distribution site for one month"]
     },
     {
       id: "quzhou-guide", enabled: false, bulletLimit: 3,
-      title: "Quzhou Ancient City AI Guide", organization: "Shandong Youxiangtu Intelligent Technology", period: "09.2025 - 02.2026",
-      summary: "Developed an LLM-based scenic-site guide with grounded question answering, voice interaction and location-aware narration.",
+      title: "Hangzhou Quzhou Ancient City AI Guide", organization: "Shandong Youxiangtu Intelligent Technology", period: "09.2025 - 02.2026",
+      summary: "Developed an AI guide that connects scenic-site knowledge, visitor questions, location triggers and cloned-voice narration into one on-site experience.",
       stack: "LLM, RAG, voice cloning, RFID, knowledge base",
       result: "Delivered an on-site prototype supporting Chinese and English map-based narration and question answering.",
-      bullets: ["Built a RAG pipeline over curated Quzhou Ancient City knowledge for grounded visitor questions and site explanations", "Tuned response styles for children, adults and older visitors, adjusting vocabulary, detail and pacing", "Integrated voice cloning and RFID point triggers to connect physical locations with contextual spoken narration"]
+      bullets: ["Built a RAG knowledge pipeline that turns curated historical material into grounded answers and contextual explanations for visitors", "Designed audience-aware response styles for children, adults and older visitors, adapting vocabulary, information density and narration pace", "Integrated voice cloning and RFID location triggers so each physical site automatically activates the relevant conversational guide and spoken narration"]
     },
     {
       id: "railway-monitoring", enabled: true, bulletLimit: 3,
-      title: "Railway Safety Monitoring System", organization: "China Railway Huat Tie", period: "09.2023 - 08.2024",
-      summary: "Developed a real-time intelligent video platform for railway maintenance depots, covering pantographs, disconnectors, train fronts and plate recognition.",
+      title: "China Railway Huat Tie Intelligent Maintenance System", organization: "China Railway Huat Tie", period: "09.2023 - 08.2024",
+      summary: "Developed an edge-AI maintenance platform that converts multi-camera depot video into real-time equipment status and operational alerts.",
       stack: "RTSP, NVIDIA Jetson, DeepStream, edge AI, Kafka, MQTT",
       result: "Deployed in Chongqing and the Chuzhou-Nanjing section; the Mexico deployment completed pre-delivery.",
-      bullets: ["Built a real-time monitoring system using 30+ 1080p RTSP streams per site", "Integrated Jetson hardware decoding, DeepStream inference and secondary inference", "Connected equipment recognition results through Kafka and MQTT"]
+      bullets: ["Built a production-oriented monitoring platform handling 30+ concurrent 1080p RTSP streams per site for railway maintenance operations", "Integrated Jetson hardware decoding, DeepStream inference and secondary recognition for pantographs, disconnectors, train fronts and vehicle identifiers", "Connected AI results to operational systems through Kafka and MQTT; deployed in Chongqing and the Chuzhou-Nanjing section, with Mexico pre-delivery completed"]
     },
     {
       id: "drone-inspection", enabled: true, bulletLimit: 3,
-      title: "Drone-Based Railway Inspection System", organization: "CHN Energy", period: "12.2024 - 05.2025",
-      summary: "Developed defect detection and fault analysis for Xinshuo Railway using UAV imagery and video.",
+      title: "CHN Energy Railway Inspection System", organization: "CHN Energy", period: "12.2024 - 05.2025",
+      summary: "Developed an intelligent railway inspection platform that turns large-scale UAV imagery into defect locations, structured findings and maintenance knowledge.",
       stack: "Qwen2.5-VL, vision-language models, image and video analysis, knowledge graphs",
       result: "Supported standardized inspection and a 100+ TB database spanning more than 50 equipment and defect categories.",
-      bullets: ["Developed UAV defect detection for over 50 equipment and defect categories", "Applied Qwen2.5-VL for visual reasoning, defect localization and zero/few-shot inference", "Built an equipment fault knowledge graph and supported a 100+ TB inspection dataset"]
+      bullets: ["Developed UAV-based small-object and defect detection covering more than 50 railway equipment and anomaly categories", "Applied Qwen2.5-VL to produce explainable defect localization and structured zero/few-shot inspection results beyond fixed detector classes", "Built an equipment-fault knowledge graph and supported a 100+ TB inspection data platform for standardized review and maintenance analysis"]
     },
     {
       id: "autonomous-drone", enabled: true, bulletLimit: 4,
@@ -206,43 +206,43 @@ window.RESUME_ZH = {
   ],
   projects: {
     "normacore-agent": {
-      title: "Claude + MCP 机械臂智能体", organization: "NormaCore CIC Hackathon 团队项目", period: "2026.11",
-      summary: "构建由 Claude 通过结构化 MCP 技能直接操作实体机械臂的智能体控制系统。",
+      title: "NormaCore 智能机械臂 Agent 控制系统", organization: "NormaCore CIC Hackathon 团队项目", period: "2026.11",
+      summary: "构建 AI 原生机械臂控制系统，使 Claude 能够理解任务并通过可复用 MCP 技能直接操作实体机械臂。",
       stack: "Claude、MCP、Python、NormaCore Station、AprilTag、机器人视觉、逆运动学",
-      result: "完成从视觉观察、目标选择到实体抓取和结果复核的闭环演示。",
-      bullets: ["将视觉观察、抓取、分类、放置与机械臂基础控制封装为 Claude 可调用的 MCP 工具", "连接顶部与腕部相机感知、NormaCore Station、逆运动学及带约束的实体动作执行", "实现 AprilTag 桌面定位、九点放置标定与腕部相机多视角采集"]
+      result: "完成可运行实机演示，由 Claude 自主完成从视觉观察、任务规划到实体抓取和结果复核的闭环流程。",
+      bullets: ["构建 AI 到实体机械臂的控制层，将自然语言指令转化为观察、规划、抓取和放置的闭环任务", "设计带视觉结果验证、自动重试与安全约束的 MCP 技能，打通顶部及腕部相机、NormaCore Station 与逆运动学控制", "实现 AprilTag 工作区定位、九点放置标定与受控多视角采集，提高实体操作的可复用性与可靠性"]
     },
     "anythingmcp-sandbox": {
       title: "AnythingMCP Code Mode 沙箱", organization: "Black Forest Hackathon 团队项目", period: "2026.10",
       bullets: ["构建可保存脚本的 Code Mode，在 MCP 连接器旁执行 JavaScript，仅将聚合结果返回给模型", "实现隔离 V8 运行时、默认只读、租户级鉴权、工具声明、资源限制与审计链路", "通过 81 项端到端检查与 20 项隔离测试，并对 15 万订单数据集完成基准验证"]
     },
     "parcel-sorting": {
-      title: "快递站智能分拣系统", organization: "团队协作项目", period: "2026.03 - 至今",
-      summary: "结合越疆 Nova5 协作机械臂、Orbbec 深度相机与 Schmalz 真空吸盘，实现包裹视觉识别、抓取与放置。",
+      title: "中国邮政快递站智能分拣系统", organization: "团队协作项目", period: "2026.03 - 至今",
+      summary: "面向中国邮政快递站开发视觉引导机器人分拣单元，实现包裹识别、三维抓取规划、吸取与分类放置。",
       stack: "Python、Tkinter、YOLO、Open3D、PCA、TCP/IP、机械臂 I/O 控制",
       result: "已在济南市邮政快递集散点试运行一个月。",
-      bullets: ["团队协作，结合越疆 Nova5、Orbbec 深度相机与 Schmalz 真空吸盘实现包裹识别、抓取与放置", "结合 YOLO 与深度点云计算抓取点、表面法线，完成手眼变换、末端姿态与 TCP 偏移补偿", "集成机械臂运动与真空 I/O 控制，构建识别、抓取、搬运及放置状态机", "实现目标预选、去重、失败恢复与实时监控；已在济南市邮政快递集散点试运行一个月"]
+      bullets: ["搭建 Nova5 机械臂、Orbbec 深度相机与 Schmalz 真空吸盘的感知到执行链路，将包裹图像转化为可执行分拣动作", "融合 YOLO 与 RGB-D 点云估计抓取点和表面方向，完成手眼坐标转换、末端姿态计算与工具中心点补偿", "集成机械臂运动、真空 I/O 与抓取放置状态机，形成统一操作流程", "实现下一目标预选、重复目标过滤、失败恢复与实时监控；系统已在济南邮政快递集散点试运行一个月"]
     },
     "quzhou-guide": {
-      title: "衢州古城智能讲解器", organization: "山东有向图智能科技有限公司", period: "2025.09 - 2026.02",
-      summary: "面向古城游览场景开发基于 LLM 的智能讲解器，提供知识库问答、语音交互与点位感知讲解。",
+      title: "杭州衢州古城智能讲解器", organization: "山东有向图智能科技有限公司", period: "2025.09 - 2026.02",
+      summary: "开发融合景区知识、游客问答、位置触发与克隆语音播报的 AI 讲解系统，形成完整现场交互体验。",
       stack: "LLM、RAG、声音克隆、RFID、古城知识库",
       result: "完成支持中英文地图讲解与问答交互的现场原型。",
-      bullets: ["整理衢州古城知识并构建 RAG 检索链路，为游客问题生成有来源边界的景点讲解", "针对儿童、成人与老年游客微调回复风格，调整用词、信息密度与讲解节奏", "集成声音克隆与 RFID 点位触发，使实体位置能够自动关联对应景点的上下文语音讲解"]
+      bullets: ["构建古城知识库与 RAG 检索链路，将历史资料转化为有知识依据的游客问答和景点讲解", "设计儿童、成人与老年游客差异化回复风格，按人群调整词汇、信息密度和讲解节奏", "集成声音克隆与 RFID 点位触发，使游客到达实体景点时自动加载对应上下文并启动对话式语音讲解"]
     },
     "railway-monitoring": {
-      title: "铁路安全视频监测系统", organization: "中铁华铁", period: "2023.09 - 2024.08",
-      summary: "面向铁路维修地库构建实时智能视频监测平台，完成受电弓、隔离开关、车头与车牌号等识别。",
+      title: "中铁华铁维保系统", organization: "中铁华铁", period: "2023.09 - 2024.08",
+      summary: "构建铁路检修地库边缘 AI 维保平台，将多路现场视频转化为实时设备状态与作业信息。",
       stack: "RTSP、NVIDIA Jetson、DeepStream、边缘 AI、Kafka、MQTT",
       result: "重庆及滁宁段已部署运行，墨西哥段已完成预交付。",
-      bullets: ["构建单站点接入 30+ 路 1080p RTSP 视频流的实时监测系统", "打通 Jetson 硬件解码、DeepStream 推理与二次推理流程", "通过 Kafka 与 MQTT 传递设备识别结果，完成系统集成"]
+      bullets: ["构建面向实际生产环境的智能维保平台，单站点并发处理 30+ 路 1080p RTSP 视频流", "打通 Jetson 硬件解码、DeepStream 推理与二次识别，覆盖受电弓、隔离开关、车头和车辆标识等关键对象", "通过 Kafka 与 MQTT 将 AI 识别结果接入业务系统；重庆及滁宁段已部署运行，墨西哥段完成预交付"]
     },
     "drone-inspection": {
-      title: "无人机铁路巡检系统", organization: "国家能源集团", period: "2024.12 - 2025.05",
-      summary: "面向新朔铁路设备巡检场景，基于无人机图像与视频开发缺陷检测与故障分析系统。",
+      title: "国家能源集团铁路巡检系统", organization: "国家能源集团", period: "2024.12 - 2025.05",
+      summary: "构建面向大规模无人机影像的智能铁路巡检平台，将现场数据转化为缺陷位置、结构化结论与设备维保知识。",
       stack: "Qwen2.5-VL、视觉语言模型、图像与视频分析、知识图谱",
       result: "支持标准化巡检并形成超过 100 TB、覆盖 50 余类设备与缺陷的数据库。",
-      bullets: ["面向超过 50 类设备及缺陷目标开发无人机小目标检测算法", "应用 Qwen2.5-VL 进行视觉推理、缺陷定位与零样本、少样本推理", "构建设备故障知识图谱，支持超 100 TB 巡检数据库建设"]
+      bullets: ["开发无人机视角小目标与缺陷检测能力，覆盖 50 余类铁路设备及异常类型", "引入 Qwen2.5-VL 完成可解释缺陷定位与结构化零样本、少样本巡检分析，补充固定类别检测能力", "构建设备故障知识图谱并支撑超 100 TB 巡检数据平台，为标准化复核与维保分析提供基础"]
     },
     "autonomous-drone": {
       title: "自主无人机导航与目标跟踪", organization: "本科毕业设计", period: "2025.01 - 2025.06",

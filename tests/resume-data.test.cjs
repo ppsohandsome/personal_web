@@ -34,6 +34,11 @@ assert(en.projects.find((entry) => entry.id === 'anythingmcp-sandbox').bullets.j
 assert(zh.projects['anythingmcp-sandbox'].bullets.join().includes('81 项'));
 assert(en.projects.find((entry) => entry.id === 'normacore-agent').bullets.join().includes('MCP'));
 assert(zh.projects['normacore-agent'].bullets.join().includes('九点放置标定'));
+assert.equal(zh.projects['normacore-agent'].title, 'NormaCore 智能机械臂 Agent 控制系统');
+assert.equal(zh.projects['parcel-sorting'].title, '中国邮政快递站智能分拣系统');
+assert.equal(zh.projects['quzhou-guide'].title, '杭州衢州古城智能讲解器');
+assert.equal(zh.projects['railway-monitoring'].title, '中铁华铁维保系统');
+assert.equal(zh.projects['drone-inspection'].title, '国家能源集团铁路巡检系统');
 assert(presentation.includes('GVwGbDMH5KE'));
 assert(en.projects.find((entry) => entry.id === 'zilo-ring').bullets.join().includes('binary 0/1'));
 assert(zh.projects['zilo-ring'].bullets.join().includes('快速双次动作'));
