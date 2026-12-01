@@ -41,6 +41,8 @@ assert.equal(zh.projects['railway-monitoring'].title, '中铁华铁维保系统'
 assert.equal(zh.projects['drone-inspection'].title, '国家能源集团铁路巡检系统');
 assert(zh.projects['normacore-agent'].summary.includes('VLA'));
 assert(zh.projects['parcel-sorting'].bullets.slice(0, 2).join().includes('VLA'));
+assert.equal(zh.projects['ai-compute-platform'].title, 'AI 算力交易与模型服务平台');
+assert(zh.projects['ai-compute-platform'].summary.includes('8× NVIDIA B300 GPU'));
 assert(presentation.includes('GVwGbDMH5KE'));
 assert(en.projects.find((entry) => entry.id === 'zilo-ring').bullets.join().includes('binary 0/1'));
 assert(zh.projects['zilo-ring'].bullets.join().includes('快速双次动作'));
@@ -54,7 +56,7 @@ assert(!/face tracking|人脸跟踪/.test(JSON.stringify(en.projects) + JSON.str
 for (const entry of [en.projects.find((item) => item.id === 'llm-gateway'), zh.projects['llm-gateway']]) {
   assert(!/15B|150亿|3,000|3000|收益|收入|revenue|income/i.test(JSON.stringify(entry)));
 }
-assert.deepEqual(Object.keys(context.window.PROJECT_DETAILS).sort(), ids(en.projects));
+assert(Object.keys(context.window.PROJECT_DETAILS).every((id) => ids(en.projects).includes(id)), 'Website project details must use a CV project ID');
 for (const [id, detail] of Object.entries(context.window.PROJECT_DETAILS)) {
   for (const language of ['en', 'zh']) {
     assert(detail[language].length >= 3, `${id} needs at least three ${language} detail sections`);

@@ -59,6 +59,14 @@ window.RESUME_DATA = {
       bullets: ["Built a VLA/agent-compatible action layer that converts natural-language instructions into closed-loop observe, plan, pick and place workflows", "Designed reusable MCP robot skills with visual result verification, automatic retry and guarded execution, giving VLA agents a reliable interface to overhead and wrist cameras, NormaCore Station and inverse kinematics", "Implemented AprilTag workspace localization, nine-point placement calibration and controlled multi-view image acquisition for reliable physical operation"]
     },
     {
+      id: "ai-compute-platform", enabled: false, bulletLimit: 3,
+      title: "AI Compute Marketplace & Model Serving Platform", organization: "Independent Project", period: "11.2026 - Present",
+      summary: "Built a unified AI compute and model-service platform spanning eight NVIDIA B300 GPUs, privately deployed models and commercial LLM APIs.",
+      stack: "8× NVIDIA B300 GPU, private model deployment, inference optimization, LLM API gateway, Claude, ChatGPT",
+      result: "Established one service entry point for high-performance local inference and cloud-model API access.",
+      bullets: ["Built and managed a model-serving environment across 8× NVIDIA B300 GPUs, standardizing access to compute resources, model instances and inference endpoints", "Deployed and optimized offline models, improving model loading, GPU memory utilization, concurrent inference and service stability", "Built a unified LLM API gateway for Claude, ChatGPT and local models, centralizing model access, request routing and usage records"]
+    },
+    {
       id: "anythingmcp-sandbox", enabled: false, bulletLimit: 3,
       title: "AnythingMCP Code Mode Sandbox", organization: "Black Forest Hackathon Team Project", period: "10.2026",
       bullets: ["Built a saved-script Code Mode that executes JavaScript beside MCP connectors and returns only the aggregated result to the model", "Implemented an isolated V8 runtime with read-only defaults, tenant-aware authorization, declared tool access, limits and audit links", "Validated the system with 81 end-to-end checks and a 20-case isolation suite; benchmarked a 150,000-order workload"]
@@ -211,6 +219,13 @@ window.RESUME_ZH = {
       stack: "VLA、Claude、MCP、Python、NormaCore Station、AprilTag、机器人视觉、逆运动学",
       result: "完成可运行实机演示，由 Claude 自主完成从视觉观察、任务规划到实体抓取和结果复核的闭环流程。",
       bullets: ["构建 VLA/Agent 可调用的实体机械臂动作层，将自然语言指令转化为观察、规划、抓取和放置的闭环任务", "设计带视觉结果验证、自动重试与安全约束的 MCP 技能，为 VLA 智能体统一接入顶部及腕部相机、NormaCore Station 与逆运动学控制", "实现 AprilTag 工作区定位、九点放置标定与受控多视角采集，提高实体操作的可复用性与可靠性"]
+    },
+    "ai-compute-platform": {
+      title: "AI 算力交易与模型服务平台", organization: "独立项目", period: "2026.11 - 至今",
+      summary: "搭建统一 AI 算力与模型服务平台，整合 8× NVIDIA B300 GPU、私有化模型推理服务及商业大模型 API。",
+      stack: "8× NVIDIA B300 GPU、离线模型部署、推理优化、LLM API 网关、Claude、ChatGPT",
+      result: "打通本地高性能推理与云端大模型服务，形成统一的算力和模型 API 交付入口。",
+      bullets: ["搭建并管理由 8× NVIDIA B300 GPU 组成的模型服务环境，统一算力资源、模型实例与推理接口", "完成离线大模型私有化部署与推理优化，围绕模型加载、显存利用、并发处理和服务稳定性提升部署效率", "构建统一 LLM API 中转层，接入 Claude、ChatGPT 及本地模型，实现多模型统一调用、请求路由与用量记录"]
     },
     "anythingmcp-sandbox": {
       title: "AnythingMCP Code Mode 沙箱", organization: "Black Forest Hackathon 团队项目", period: "2026.10",
