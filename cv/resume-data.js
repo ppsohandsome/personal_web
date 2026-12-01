@@ -14,7 +14,6 @@ window.RESUME_DATA = {
   languages: ["Chinese (Native)", "English (IELTS 6.5)", "German (A2)"],
   activities: ["CyberLago hackathon challenge award", "AdventureX hackathon track third prize", "Shandong Jiaotong University debate team"],
   awards: [
-    { id: "vast-outstanding", title: "IEEE VAST Challenge Outstanding Award: Award for Innovative Support for Analytical Pivoting" },
     { id: "innovation-national", title: "National College Student Innovation and Entrepreneurship Training Program project approval (2024)" },
     { id: "innovation-provincial", title: "Provincial Second Prize, College Student Innovation and Entrepreneurship Training Program (2022)" },
     { id: "lanqiao", title: "National Excellence Award, 14th Lanqiao Cup Competition" },
@@ -149,6 +148,11 @@ window.RESUME_DATA = {
   ],
   publications: [
     {
+      id: "vast-agent-analysis",
+      title: "Agent Anomaly Event-Chain Analysis Framework",
+      bullets: ["Developed a framework for tracing and analysing anomalous event chains in agent workflows", "Received the Award for Innovative Support for Analytical Pivoting and presented the work at an IEEE Workshop in Boston"]
+    },
+    {
       id: "svd-imoe",
       title: "SVD-IMOE: Pretrained Spectral Directions as Implicit Routers for Low-Rank Adaptation",
       bullets: ["ICLR 2027 submission in progress"]
@@ -178,7 +182,6 @@ window.RESUME_ZH = {
   languages: ["中文（母语）", "英语（雅思 6.5）", "德语（A2）"],
   activities: ["德国 CyberLago 黑客松命题赛道奖", "杭州 AdventureX 黑客松赛道三等奖", "新国辩山东交通学院校队成员"],
   awards: [
-    { id: "vast-outstanding", title: "IEEE VAST 挑战赛 Outstanding 特殊奖项：Award for Innovative Support for Analytical Pivoting" },
     { id: "innovation-national", title: "2024 年度大学生创新创业训练计划国家级立项" },
     { id: "innovation-provincial", title: "2022 年度大学生创新创业训练计划省级二等奖" },
     { id: "lanqiao", title: "第十四届蓝桥杯大赛国家级优秀奖" },
@@ -297,6 +300,11 @@ window.RESUME_ZH = {
     { id: "web-intern", title: "Web 工程师实习生", organization: "百工信息科技", period: "2025.06 - 2025.09", bullets: ["开发施工动态监测平台的后端与前端功能", "设计 API 并与工程团队协作完成系统集成"] }
   ],
   publications: [
+    {
+      id: "vast-agent-analysis",
+      title: "Agent 异常事件链路分析框架",
+      bullets: ["提出面向 Agent 工作流的异常事件链路追踪与分析框架", "获得 Award for Innovative Support for Analytical Pivoting，并在波士顿 IEEE Workshop 进行演讲"]
+    },
     {
       id: "svd-imoe",
       title: "SVD-IMOE: Pretrained Spectral Directions as Implicit Routers for Low-Rank Adaptation",

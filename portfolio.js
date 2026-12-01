@@ -116,7 +116,6 @@
     'mapf-wt-rbf': 'http://nyzr.njupt.edu.cn/ch/reader/view_abstract.aspx?file_no=202604013&flag=1'
   };
   const awards = [
-    pair('IEEE VAST Challenge Outstanding Award: Award for Innovative Support for Analytical Pivoting', 'IEEE VAST 挑战赛 Outstanding 特殊奖：Award for Innovative Support for Analytical Pivoting'),
     pair('CyberLago Hackathon, Challenge Track Award', '德国 CyberLago 黑客松命题赛道奖'),
     pair('AdventureX Hackathon, Track Third Prize', '杭州 AdventureX 黑客松赛道三等奖'),
     pair('Huawei Kunpeng Competition, openEuler Track, Provincial First Prize', '华为鲲鹏大赛 openEuler 赛道省级一等奖'),
@@ -194,9 +193,12 @@
       research.innerHTML = `<div class="row"><h2>${tr('Research & Recognition', '研究与荣誉')}</h2><div class="timeline-layout">
         <div class="timeline-column"><h3>${tr('Publications & Submissions', '论文与投稿')}</h3><div class="timeline">${data.publications.map((entry) => {
           const title = publicationUrls[entry.id] ? external(publicationUrls[entry.id], entry.title) : esc(entry.title);
-          return `<article class="timeline__item" data-entry-id="${entry.id}"><p class="timeline__meta">${entry.id === 'svd-imoe' ? tr('Submission in progress', '投稿中') : tr('Published', '已发表')}</p><h4>${title}</h4>${list(entry.bullets)}</article>`;
+          const status = entry.id === 'svd-imoe' ? tr('Submission in progress', '投稿中')
+            : entry.id === 'vast-agent-analysis' ? tr('Workshop Presentation', 'Workshop 演讲')
+              : tr('Published', '已发表');
+          return `<article class="timeline__item" data-entry-id="${entry.id}"><p class="timeline__meta">${status}</p><h4>${title}</h4>${list(entry.bullets)}</article>`;
         }).join('')}</div></div>
-        <div class="timeline-column"><h3>${tr('Competitions & Awards', '竞赛与奖项')}</h3><ul class="recognition-list">${awards.map((award, index) => `<li>${index === 2 ? external('https://gallery.adventure-x.cn/projects/cmryvrum9000602l7g4o7boke', award[lang]) : esc(award[lang])}</li>`).join('')}</ul></div>
+        <div class="timeline-column"><h3>${tr('Competitions & Awards', '竞赛与奖项')}</h3><ul class="recognition-list">${awards.map((award, index) => `<li>${index === 1 ? external('https://gallery.adventure-x.cn/projects/cmryvrum9000602l7g4o7boke', award[lang]) : esc(award[lang])}</li>`).join('')}</ul></div>
         </div></div>`;
       document.querySelector('.header__text > p').textContent = tr('Computer vision, robotics and large-model applications. Building perception-to-action systems that work in practice.', '计算机视觉、机器人与大模型应用。从视觉感知到实际动作，构建可落地的系统。');
       document.querySelector('.about__text > p').textContent = tr('I am a Computer and Information Science master’s student at the University of Konstanz. My work spans robot perception and control, edge vision deployment, LLM fine-tuning, RAG and knowledge graphs, with hands-on engineering and team collaboration experience.', '康斯坦茨大学计算机与信息科学硕士研究生，实践方向涵盖机器人感知与控制、边缘视觉部署、LLM 微调、RAG 与知识图谱，具备工程落地与团队协作经验。');

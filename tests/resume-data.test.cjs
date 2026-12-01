@@ -52,6 +52,9 @@ assert(presentation.includes("'quzhou-guide'"));
 assert(!presentation.includes('Project Funding & Activities'));
 assert(presentation.includes('Shandong Jiaotong University debate team member'));
 assert(zh.publications.find((entry) => entry.id === 'svd-imoe').bullets.join().includes('投稿中'));
+assert(!en.awards.some((entry) => entry.id === 'vast-outstanding'));
+assert(zh.publications.find((entry) => entry.id === 'vast-agent-analysis').bullets.join().includes('波士顿 IEEE Workshop'));
+assert(!presentation.includes('IEEE VAST Challenge Outstanding Award'));
 assert(!/face tracking|人脸跟踪/.test(JSON.stringify(en.projects) + JSON.stringify(zh.projects)));
 for (const entry of [en.projects.find((item) => item.id === 'llm-gateway'), zh.projects['llm-gateway']]) {
   assert(!/15B|150亿|3,000|3000|收益|收入|revenue|income/i.test(JSON.stringify(entry)));
