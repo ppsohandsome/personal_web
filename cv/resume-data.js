@@ -14,6 +14,7 @@ window.RESUME_DATA = {
   languages: ["Chinese (Native)", "English (IELTS 6.5)", "German (A2)"],
   activities: ["CyberLago hackathon challenge award", "AdventureX hackathon track third prize", "Shandong Jiaotong University debate team"],
   awards: [
+    { id: "international-tuition-scholarship", title: "International Student Tuition Fee Exemption Scholarship" },
     { id: "innovation-national", title: "National College Student Innovation and Entrepreneurship Training Program project approval (2024)" },
     { id: "innovation-provincial", title: "Provincial Second Prize, College Student Innovation and Entrepreneurship Training Program (2022)" },
     { id: "lanqiao", title: "National Excellence Award, 14th Lanqiao Cup Competition" },
@@ -139,6 +140,11 @@ window.RESUME_DATA = {
       id: "zilo-ring", enabled: false, bulletLimit: 3,
       title: "Zilo Ring: Micro-Gesture IMU Input", organization: "Personal Project", period: "2026",
       bullets: ["Built a low-latency Linux application that converts subtle finger motion from a BLE IMU ring into discrete input", "Mapped downward and upward micro-gestures to binary 0/1, with a rapid double gesture used to confirm and compile Morse sequences", "Implemented IMU bias correction, temporal segmentation, waveform KNN classification, rejection diagnostics, and persistent recognition logs"]
+    },
+    {
+      id: "e-david", enabled: false, bulletLimit: 2,
+      title: "E-David Painting Robot", organization: "University of Konstanz Research Project", period: "2025 - Present",
+      bullets: ["Contributed to the E-David painting robot project at the University of Konstanz", "Explored the robot-painting workflow from visual input and painting-path generation to physical execution"]
     }
   ],
   experience: [
@@ -182,6 +188,7 @@ window.RESUME_ZH = {
   languages: ["中文（母语）", "英语（雅思 6.5）", "德语（A2）"],
   activities: ["德国 CyberLago 黑客松命题赛道奖", "杭州 AdventureX 黑客松赛道三等奖", "新国辩山东交通学院校队成员"],
   awards: [
+    { id: "international-tuition-scholarship", title: "国际学生学费减免奖学金" },
     { id: "innovation-national", title: "2024 年度大学生创新创业训练计划国家级立项" },
     { id: "innovation-provincial", title: "2022 年度大学生创新创业训练计划省级二等奖" },
     { id: "lanqiao", title: "第十四届蓝桥杯大赛国家级优秀奖" },
@@ -292,6 +299,10 @@ window.RESUME_ZH = {
     "zilo-ring": {
       title: "Zilo Ring：IMU 戒指微手势输入", organization: "个人项目", period: "2026",
       bullets: ["构建 Linux 低延迟应用，将 BLE IMU 戒指捕捉的手指细微动作转换为离散输入", "将向下、向上微手势分别编码为 0/1，以快速双次动作为确认，将摩斯码序列编译为文本", "实现 IMU 偏置校正、动作时序分段、波形 KNN 分类、拒识诊断与识别日志持久化"]
+    },
+    "e-david": {
+      title: "E-David 绘画机器人", organization: "康斯坦茨大学研究项目", period: "2025 - 至今",
+      bullets: ["参与康斯坦茨大学 E-David 绘画机器人项目的研究与开发", "探索从视觉输入、绘制路径生成到机器人实体绘画执行的完整流程"]
     }
   },
   experience: [
@@ -302,7 +313,7 @@ window.RESUME_ZH = {
   publications: [
     {
       id: "vast-agent-analysis",
-      title: "Agent 异常事件链路分析框架",
+      title: "Agent Anomaly Event-Chain Analysis Framework",
       bullets: ["提出面向 Agent 工作流的异常事件链路追踪与分析框架", "获得 Award for Innovative Support for Analytical Pivoting，并在波士顿 IEEE Workshop 进行演讲"]
     },
     {

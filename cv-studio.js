@@ -1,6 +1,6 @@
 const STORAGE_KEY = 'chunpo-cv-studio-v10';
 const originalData = structuredClone(window.RESUME_DATA);
-const PERSONAL_PROJECT_IDS = new Set(['bearfit', 'music-universe', 'braindance', 'soarm-vision', 'llm-gateway', 'zilo-ring']);
+const PERSONAL_PROJECT_IDS = new Set(['bearfit', 'music-universe', 'braindance', 'soarm-vision', 'llm-gateway', 'zilo-ring', 'e-david']);
 
 const buildDefaultIncluded = () => ({
   modules: { skills: true, languages: true, activities: true },
